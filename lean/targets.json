@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010134-A9ED-ConstantBoundsForFiveIntegerPairwiseSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a5acb6e2a2e38ab8b5c411942d197b59b50728124c83c540de79b9a80259d9ba",
+      "source": {
+        "revision": "65b8bf6f1bf0148f96560ebc9194560c95be373a",
+        "path": "README.md",
+        "sha256": "bae09f44078d02d027714ea458bddd95da0054bc1820679402406adf643c84f3",
+        "authors": [
+          "Wouter van Doorn"
+        ],
+        "locator": "van Doorn, arXiv:2605.00040v1, Section 5, page 5, Theorem 5 and Section 6, page 8, Theorem 8.",
+        "prior_credit": "Choi, Erdős and Szemerédi gave a logarithmic upper bound. Wouter van Doorn proved the stated constant bounds and explained why the earlier logarithmic lower-bound example requires positive witnesses."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $N$, the threshold satisfies $g_5(N)<120{,}000{,}000$. For every $N\\ge 3$, it also satisfies $4\\le g_5(N)$. In particular, $g_5(N)\\asymp 1$ as $N\\to\\infty$.",
+          "title": "Erdős Problem 866 on constant bounds for five integers",
+          "value": "The two inequalities give a fixed growth order and preserve the explicit uniform upper bound and the lower-bound range."
+        },
+        "zh": {
+          "statement": "对每个正整数 $N$，阈值满足 $g_5(N)<120{,}000{,}000$。当 $N\\ge 3$ 时，还有 $4\\le g_5(N)$。因此当 $N\\to\\infty$ 时，$g_5(N)\\asymp 1$。",
+          "title": "埃尔德什第 866 题中五个整数的两两和阈值的常数界",
+          "value": "这两个不等式确定了增长阶，并保留了明确的统一上界及下界适用范围。"
+        }
+      }
+    }
+  }
 }
